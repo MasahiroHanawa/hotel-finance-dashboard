@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HotelFinanceDashboard.Api.Tests/HotelFinanceDashboard.Api.Tests.csproj" />
+  <Project Path="HotelFinanceDashboard.Api/HotelFinanceDashboard.Api.csproj" />
+</Solution>
